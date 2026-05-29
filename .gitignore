@@ -1,0 +1,17 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# ML models (optional if using LFS)
+*.h5
+*.pkl
+*.keras
+*.pt
+
+# env
+.env
+
+# build
+dist/
+build/
