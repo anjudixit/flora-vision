@@ -28,8 +28,9 @@ const Login = () => {
     try {
       const res = await api.post("/auth/login", {
         email: email.trim(),
-        password: password.trim(),
+        password,
       });
+
 
       // Save user + token
       login(res.data);

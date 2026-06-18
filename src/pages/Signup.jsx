@@ -38,10 +38,12 @@ const Signup = () => {
 
     try {
       const res = await api.post("/auth/register", {
-        name,
-        email,
+        name: name.trim(),
+        email: email.trim(),
         password,
       });
+
+
 
       console.log("SIGNUP SUCCESS:", res.data);
 

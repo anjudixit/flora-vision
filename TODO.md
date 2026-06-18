@@ -1,7 +1,10 @@
-# TODO - Backend not running fix
+# TODO
 
-- [ ] Update `flora-vision/server/server.js` to validate required environment variables at startup.
-- [ ] Add Express error-handling middleware so runtime errors are visible.
-- [ ] Ensure missing env vars fail fast with a clear console message.
-- [ ] Restart backend and confirm `/` route and API routes work.
+## CORS fix for login/signup
+- [x] Update `server/server.js` to use dynamic CORS origin function (reflects request origin if allowed).
+- [x] Add global `app.options('*', cors(...))` handler to ensure preflight responses include CORS headers.
+- [x] Add/verify `allowedHeaders` and `methods` in CORS config include Authorization + Content-Type.
+- [x] Restart backend server and test `/api/auth/login` and `/api/auth/register` from `http://localhost:5173`.
+
+
 
